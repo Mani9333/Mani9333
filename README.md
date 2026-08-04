@@ -36,7 +36,7 @@ experiments, and whatever I'm curious about at the moment.
 - **[text-to-sql-agent](https://github.com/Mani9333/text-to-sql-agent)** — natural‑language → SQL over your database, with read‑only, AST‑level guardrails.
 - **[mcp-tools-server](https://github.com/Mani9333/mcp-tools-server)** — a Model Context Protocol server exposing tools & resources to AI clients.
 
-*Every project runs locally with zero API keys — clone and `make demo`. I also keep a library of study & interview‑prep notes in **[learn_guides](https://github.com/Mani9333/learn_guides)**.*
+*Every project runs locally with zero API keys — clone and `make demo`.*
 
 ### 🧰 A few things I work with
 `Java / Spring Boot` · `Python / FastAPI` · `TypeScript / React / Node` · `SQL` · `Kafka` ·

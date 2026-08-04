@@ -7,9 +7,11 @@ one corner of it.
 Most of my work has been **backend and distributed systems** in **Java / Spring
 Boot** — high‑throughput, event‑driven microservices and large‑scale **data
 pipelines** (Kafka, PySpark/Scala on GCP Dataproc, Airflow) running on the cloud
-(GCP / AWS / Azure, Kubernetes). Along the way I've shipped plenty of
-**full‑stack** work (React, Node.js, TypeScript) and, more recently, a good deal
-of **production AI engineering** — LLM agents, Retrieval‑Augmented Generation,
+(GCP / AWS / Azure, Kubernetes). I'm just as comfortable in **Python** — it's my
+go‑to for data pipelines, FastAPI services, and most of my AI work — and honestly
+I'll happily pick up whatever language a problem needs. I've also shipped plenty
+of **full‑stack** work (React, Node.js, TypeScript), and more recently gone deep
+on **production AI engineering** — LLM agents, Retrieval‑Augmented Generation,
 and MCP tooling wired into real services.
 
 Mostly, I just enjoy **building things and learning something new every day** —
@@ -22,8 +24,8 @@ experiments, and whatever I'm curious about at the moment.
 
 ### 🧭 What I focus on
 - **Backend & distributed systems** — event‑driven microservices, high‑throughput REST/GraphQL APIs, and the reliability/observability to run them in production.
-- **Data platform & pipelines** — batch + streaming at scale with Kafka, Spark/Dataproc, and Airflow across GCP/AWS/Azure.
-- **Production AI** — LLM agents, RAG, MCP tooling, and evaluation/guardrails — built as real services, not demos.
+- **Data platform & pipelines** — batch + streaming at scale with Kafka, Spark/Dataproc, and Airflow across GCP/AWS/Azure (mostly in Python & Scala).
+- **Production AI** — LLM agents, RAG, MCP tooling, and evaluation/guardrails — built as real services, not demos (Python).
 - **Engineering craft** — clean architecture, tests, and clear docs; I like things that are easy to read and that actually run.
 
 ### 🚀 A few things I've built
@@ -43,4 +45,3 @@ experiments, and whatever I'm curious about at the moment.
 
 ### 📫 Reach me
 - LinkedIn — [manikanta-ellenki](https://linkedin.com/in/manikanta-ellenki)
-- Email — mani.ellenki@gmail.com

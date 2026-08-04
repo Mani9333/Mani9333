@@ -17,6 +17,9 @@ picking up a new language, framework, or idea and turning it into something that
 actually runs. This GitHub is where I tinker with that: side projects,
 experiments, and whatever I'm curious about at the moment.
 
+> 🌱 **Currently** going deep on production AI — LLM agents, RAG, and MCP —
+> layered on top of the backend & data‑platform work I do day to day.
+
 ### 🧰 A few things I work with
 `Java / Spring Boot` · `Python` · `TypeScript / React / Node` · `SQL` · `Kafka` ·
 `Spark / Dataproc` · `Airflow` · `GCP / AWS / Azure` · `Kubernetes` · `Docker` ·

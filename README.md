@@ -20,6 +20,22 @@ experiments, and whatever I'm curious about at the moment.
 > 🌱 **Currently** going deep on production AI — LLM agents, RAG, and MCP —
 > layered on top of the backend & data‑platform work I do day to day.
 
+### 🧭 What I focus on
+- **Backend & distributed systems** — event‑driven microservices, high‑throughput REST/GraphQL APIs, and the reliability/observability to run them in production.
+- **Data platform & pipelines** — batch + streaming at scale with Kafka, Spark/Dataproc, and Airflow across GCP/AWS/Azure.
+- **Production AI** — LLM agents, RAG, MCP tooling, and evaluation/guardrails — built as real services, not demos.
+- **Engineering craft** — clean architecture, tests, and clear docs; I like things that are easy to read and that actually run.
+
+### 🚀 A few things I've built
+- **[llm-gateway](https://github.com/Mani9333/llm-gateway)** — OpenAI‑compatible LLM gateway (Spring Boot): multi‑provider routing + fallback, caching, rate‑limiting, cost tracking, and Prometheus metrics.
+- **[spark-vector-pipeline](https://github.com/Mani9333/spark-vector-pipeline)** — PySpark/Dataproc batch job that chunks, embeds, and indexes documents into a vector database at scale.
+- **[kafka-ai-enrichment](https://github.com/Mani9333/kafka-ai-enrichment)** — real‑time Kafka pipeline that enriches events with an LLM, with a dead‑letter queue and consumer‑lag dashboard.
+- **[rag-doc-qa](https://github.com/Mani9333/rag-doc-qa)** — Retrieval‑Augmented Generation over your documents, with citations and a pluggable vector store.
+- **[text-to-sql-agent](https://github.com/Mani9333/text-to-sql-agent)** — natural‑language → SQL over your database, with read‑only, AST‑level guardrails.
+- **[mcp-tools-server](https://github.com/Mani9333/mcp-tools-server)** — a Model Context Protocol server exposing tools & resources to AI clients.
+
+*Every project runs locally with zero API keys — clone and `make demo`. I also keep a library of study & interview‑prep notes in **[learn_guides](https://github.com/Mani9333/learn_guides)**.*
+
 ### 🧰 A few things I work with
 `Java / Spring Boot` · `Python` · `TypeScript / React / Node` · `SQL` · `Kafka` ·
 `Spark / Dataproc` · `Airflow` · `GCP / AWS / Azure` · `Kubernetes` · `Docker` ·

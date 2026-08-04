@@ -39,7 +39,7 @@ experiments, and whatever I'm curious about at the moment.
 *Every project runs locally with zero API keys — clone and `make demo`. I also keep a library of study & interview‑prep notes in **[learn_guides](https://github.com/Mani9333/learn_guides)**.*
 
 ### 🧰 A few things I work with
-`Java / Spring Boot` · `Python` · `TypeScript / React / Node` · `SQL` · `Kafka` ·
+`Java / Spring Boot` · `Python / FastAPI` · `TypeScript / React / Node` · `SQL` · `Kafka` ·
 `Spark / Dataproc` · `Airflow` · `GCP / AWS / Azure` · `Kubernetes` · `Docker` ·
 `PostgreSQL / vector DBs` · `LLMs · RAG · agents (LangGraph, MCP)`
 

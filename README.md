@@ -52,7 +52,6 @@ Many projects include offline or local demo options. Each repository README expl
 
 ### 📫 Let's connect
 
-- **Portfolio:** [maniellenki.dev](https://maniellenki.dev)
 - **LinkedIn:** [manikanta-ellenki](https://www.linkedin.com/in/manikanta-ellenki)
 - **GitHub:** [Mani9333](https://github.com/Mani9333)
 
